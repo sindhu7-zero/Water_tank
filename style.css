@@ -1,0 +1,19 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+
+input {
+    width: 350px;
+    padding: 6px;
+}
+
+button {
+    padding: 6px 15px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+svg {
+    border-bottom: 3px solid #333;
+}

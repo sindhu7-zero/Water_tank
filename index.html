@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Water Tank Visualization</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Water Tank Problem</h1>
+
+    <label for="heightsInput">Enter block heights (comma separated):</label><br><br>
+    <input type="text" id="heightsInput" value="0,4,0,0,0,6,0,6,4,0">
+    <button id="calcButton">Calculate Water</button>
+
+    <br><br>
+
+    <svg id="waterSVG" width="800" height="300"></svg>
+
+    <h2>Total Water Trapped: <span id="waterResult">0</span> Units</h2>
+
+    <script src="script.js"></script>
+</body>
+</html>
